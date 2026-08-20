@@ -1,20 +1,33 @@
 {
   "contactos": [
     {
-      "id": "1",
-      "nombre": "Gustavo",
-      "telefono": "3217532037",
-      "correo": "gustavo@gmail.com",
-      "empresa": "SENA",
-      "etiqueta": "profe"
+      "nombre": "esteban velasquez ",
+      "telefono": "300",
+      "correo": "esteban@gmail.com",
+      "etiqueta": "Esclavo",
+      "id": "cdjbbdkS6TU"
     },
     {
-      "nombre": "Jhonier pitillo",
-      "telefono": "3122434443",
-      "correo": "guto@gmail.com",
-      "empresa": "sena",
-      "etiqueta": "aprendiz",
-      "id": "Bmz2dNpXSeE"
+      "nombre": "diego",
+      "telefono": "3112456789",
+      "correo": "diego@sena.com",
+      "etiqueta": "negro",
+      "id": "bBUNJyAA9ao"
+    },
+    {
+      "nombre": "juan",
+      "telefono": "300",
+      "correo": "juan@gmail.com",
+      "etiqueta": "Esclavo",
+      "id": "loY0gzi2rDY"
+    },
+    {
+      "nombre": "Gustavo ",
+      "telefono": "3112456789",
+      "correo": "gus@gmail.com",
+      "empresa": "SENA",
+      "etiqueta": "Trabajo",
+      "id": "cYtvOMgqLZc"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

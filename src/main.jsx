@@ -10,6 +10,8 @@ import App from './App.jsx'
 import './index.css'
 // Importamos los estilos globales
 
+import './api'  // Importamos la API
+
 
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
@@ -17,3 +19,4 @@ ReactDOM.createRoot(document.getElementById('root')).render(
     {/* Aquí montamos nuestra Agenda ADSO */}
   </React.StrictMode>,
 );
+
