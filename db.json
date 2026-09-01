@@ -1,0 +1,34 @@
+{
+  "contactos": [
+    {
+      "nombre": "esteban velasquez ",
+      "telefono": "300",
+      "correo": "esteban@gmail.com",
+      "etiqueta": "Esclavo",
+      "id": "cdjbbdkS6TU"
+    },
+    {
+      "nombre": "diego",
+      "telefono": "3112456789",
+      "correo": "diego@sena.com",
+      "etiqueta": "negro",
+      "id": "bBUNJyAA9ao"
+    },
+    {
+      "nombre": "juan",
+      "telefono": "300",
+      "correo": "juan@gmail.com",
+      "etiqueta": "Esclavo",
+      "id": "loY0gzi2rDY"
+    },
+    {
+      "nombre": "Gustavo ",
+      "telefono": "3112456789",
+      "correo": "gus@gmail.com",
+      "empresa": "SENA",
+      "etiqueta": "Trabajo",
+      "id": "cYtvOMgqLZc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
