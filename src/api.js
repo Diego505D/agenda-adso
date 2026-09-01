@@ -1,6 +1,5 @@
 const API = "http://localhost:3002/contactos";
 
-// GET - Listar contactos
 export async function listarContactos() {
   const res = await fetch(API);
 
